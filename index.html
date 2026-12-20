@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Nouhaila Labiz</title>
+  <style>
+    /* ---------- Base ---------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #e9e9e9;
+      font-family: Helvetica, Arial, sans-serif;
+      font-size: 8.2pt;
+      color: #222;
+    }
+
+    /* ---------- Page A4 ---------- */
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto;
+      padding: 34pt 46pt 40pt 47pt;
+      background: #fff;
+    }
+
+    /* ---------- En-tête ---------- */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 11pt;
+    }
+
+    .identity {
+      padding-top: 14pt;
+    }
+
+    .identity h1 {
+      font-size: 21pt;
+      line-height: 1.1;
+      font-weight: 700;
+      color: #000;
+    }
+
+    .title {
+      margin-top: 3pt;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #222;
+    }
+
+    .contact {
+      margin-top: 4pt;
+      font-size: 8.5pt;
+    }
+
+    .contact + .contact {
+      margin-top: 1pt;
+    }
+
+    .photo {
+      width: 76.5pt;
+      height: 93.6pt;
+      object-fit: cover;
+    }
+
+    /* ---------- Sections ---------- */
+    section {
+      margin-bottom: 6pt;
+    }
+
+    h2 {
+      padding: 0 4.6pt 1.5pt;
+      margin-bottom: 6pt;
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #000;
+      border-bottom: 0.8pt solid #000;
+    }
+
+    .text {
+      padding: 0 4.6pt;
+      line-height: 9.9pt;
+    }
+
+    .line {
+      padding: 0 4.6pt;
+      margin-bottom: 7.5pt;
+    }
+
+    .line strong {
+      font-weight: 700;
+    }
+
+    /* ---------- Listes à puces ---------- */
+    ul {
+      list-style: none;
+      margin-bottom: 7.5pt;
+    }
+
+    li {
+      padding-left: 6.8pt;
+      margin-bottom: 7.5pt;
+      text-indent: -4pt;
+    }
+
+    li::before {
+      content: "• ";
+    }
+
+    /* ---------- Impression / export PDF ---------- */
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+      .page {
+        margin: 0;
+        width: 100%;
+      }
+    }
+
+    /* ---------- Petit écran ---------- */
+    @media (max-width: 800px) {
+      .page {
+        width: 100%;
+        padding: 20pt 16pt;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+
+    <header class="header">
+      <div class="identity">
+        <h1>NOUHAILA LABIZ</h1>
+        <p class="title">ÉTUDIANTE EN CYCLE D’INGÉNIEUR EN GÉNIE BIOMÉDICAL</p>
+        <p class="contact">Dakhla, Maroc</p>
+        <p class="contact">0609870840 &nbsp;|&nbsp; labiznouhaila@gmail.com</p>
+      </div>
+      <img class="photo" src="photo.jpg" alt="Photo de Nouhaila Labiz">
+    </header>
+
+    <section>
+      <h2>PROFIL</h2>
+      <p class="text">
+        Étudiante en cycle d’ingénieur en Génie biomédical à l’UM6SS de Dakhla, titulaire d’un DUT en
+        Génie des procédés alimentaires. Mes stages à l’INRH, à l’ONEP et en milieu hospitalier m’ont
+        permis de découvrir le travail en laboratoire et l’environnement des équipements médicaux.
+        Sérieuse, organisée et motivée, je souhaite développer mes compétences dans le domaine biomédical.
+      </p>
+    </section>
+
+    <section>
+      <h2>FORMATION</h2>
+      <p class="line"><strong>Cycle d’ingénieur en Génie biomédical — UM6SS, Dakhla</strong> | En cours</p>
+      <p class="line"><strong>DUT Génie des procédés alimentaires — EST Dakhla</strong></p>
+      <p class="line"><strong>Baccalauréat, filière Sciences de la Vie et de la Terre (SVT)</strong></p>
+    </section>
+
+    <section>
+      <h2>EXPÉRIENCES DE STAGE</h2>
+      <p class="line"><strong>Stage d’observation — Hôpital militaire de Laâyoune (UM6SS)</strong></p>
+      <ul>
+        <li>Découverte du service biomédical et de son fonctionnement.</li>
+        <li>Observation des équipements médicaux, de leurs composants et de leurs fonctions.</li>
+        <li>Découverte des activités techniques et administratives liées aux dispositifs médicaux.</li>
+      </ul>
+      <p class="line"><strong>Stages — INRH et ONEP (DUT)</strong></p>
+      <ul>
+        <li>Découverte des activités de laboratoire et des procédures de suivi et de contrôle.</li>
+        <li>Observation des analyses et des pratiques professionnelles en laboratoire.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>COMPÉTENCES</h2>
+      <ul>
+        <li>Découverte des dispositifs médicaux et de leur environnement technique.</li>
+        <li>Notions de laboratoire, d’observation et de suivi des procédures.</li>
+        <li>Organisation, rigueur, sens des responsabilités et travail en équipe.</li>
+        <li>Capacité d’apprentissage et motivation.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>LANGUES</h2>
+      <p class="line">Arabe : langue maternelle &nbsp;|&nbsp; Français : niveau intermédiaire &nbsp;|&nbsp; Anglais : niveau intermédiaire</p>
+    </section>
+
+    <section>
+      <h2>CENTRES D’INTÉRÊT</h2>
+      <p class="line">Génie biomédical • Technologies médicales • Informatique • Sciences appliquées</p>
+    </section>
+
+  </main>
+</body>
+</html>
